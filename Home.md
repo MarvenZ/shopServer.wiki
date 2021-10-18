@@ -1,3 +1,27 @@
+# Server Classes
+
+## Server
+| para_name | param_type | max_lenth | default_value |compusary | param_description |
+|:---:|:---:|:---:|:---:|:---:|:---|
+
+## Customer
+| para_name | param_type | max_lenth | default_value |compusary | param_description |
+|:---:|:---:|:---:|:---:|:---:|:---|
+| nUserId | int | | null | true | |
+| UserGeoInfo | GeoInfo | | null | true | |
+
+
+## Order
+| para_name | param_type | max_lenth | default_value |compusary | param_description |
+|:---:|:---:|:---:|:---:|:---:|:---|
+| nUserId | int | | null | true | Identify who made the order |
+| OrderGeoInfo | GeoInfo | | null | true | where to deliver |
+| mOrderItems | map< int nItmenId, int nItemNum > | 1024 | null | true | |
+| cOrderStatus | 
+
+## Item
+
+
 # Server Functions
 
 ## getStockInfo( )
